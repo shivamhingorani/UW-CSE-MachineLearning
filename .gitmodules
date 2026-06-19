@@ -1,0 +1,9 @@
+[submodule "Assignments"]
+	path = Assignments
+	url = git@github.com:shivamhingorani/UW-CSE-MachineLearning-Assignments.git
+[submodule "Learning Reflections"]
+	path = Learning Reflections
+	url = git@github.com:shivamhingorani/UW-CSE-MachineLearning-LearningReflections.git
+[submodule "Section Handouts"]
+	path = Section Handouts
+	url = git@github.com:shivamhingorani/UW-CSE-MachineLearning-SectionHandouts.git
